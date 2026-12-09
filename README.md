@@ -13,7 +13,7 @@
       <p><b>Osurrada ben</b></p>
     </td>
     <td width="35%" align="right">
-      <img src="./resim.jpg" width="220" />
+      <img src="./resim.jpg" width="240" />
     </td>
   </tr>
 </table>
